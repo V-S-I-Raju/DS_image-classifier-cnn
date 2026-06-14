@@ -1,0 +1,8 @@
+{
+    "IMG_HEIGHT": 32,
+    "IMG_WIDTH": 32,
+    "BATCH_SIZE": 64,
+    "EPOCHS": 15,
+    "NUM_CLASSES": 10,
+    "MODEL_PATH": "D:\\Desktop\\CodeTech_Projects\\DS_image-classifier-cnn\\outputs\\model\\cnn_model.h5"
+}
